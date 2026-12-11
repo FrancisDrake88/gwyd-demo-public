@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Go West, Young Dwarves: tech demo</title>
+<style>
+  :root { --bg:#1d1a16; --card:#2a2520; --ink:#efe6d8; --muted:#b9ab96; --gold:#d9a441; --gold2:#f0c060; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width:680px; margin:0 auto; padding:56px 24px 72px; }
+  h1 { font-size:2.3rem; line-height:1.15; margin:0 0 6px; color:var(--gold2); letter-spacing:.5px; }
+  .sub { color:var(--muted); margin:0 0 36px; font-style:italic; }
+  section { background:var(--card); border:1px solid #3d352c; border-radius:10px; padding:24px 26px; margin-bottom:22px; }
+  h2 { font-size:1.25rem; margin:0 0 12px; color:var(--gold); }
+  ol { margin:0; padding-left:22px; } li { margin:4px 0; }
+  .btn { display:inline-block; margin-top:14px; padding:12px 22px; border-radius:8px; background:var(--gold);
+         color:#1d1a16; font:600 1rem system-ui, sans-serif; text-decoration:none; }
+  .btn:hover { background:var(--gold2); }
+  .btn.alt { background:transparent; color:var(--gold2); border:1px solid var(--gold); }
+  .note { color:var(--muted); font-size:.92rem; margin-top:12px; }
+  code { background:#1d1a16; padding:1px 6px; border-radius:4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Go West, Young Dwarves</h1>
+  <p class="sub">Tech demo: the dungeon delver. Build a party, pick a dungeon, see who walks out.</p>
+
+  <section>
+    <h2>1. Download</h2>
+    <ol>
+      <li>Download <code>GWYD-demo.zip</code> (Windows 64-bit, about 70 MB).</li>
+      <li>Right-click it, choose <b>Extract All</b>, and type the password you were sent.</li>
+      <li>Open the extracted folder and run <b>GWYD.exe</b>. If Windows SmartScreen warns you, click
+          <b>More info</b>, then <b>Run anyway</b>.</li>
+    </ol>
+    <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/releases/latest">Download the demo</a>
+    <p class="note">No password? Ask whoever sent you this link.</p>
+  </section>
+
+  <section>
+    <h2>2. Play</h2>
+    <p>Build a party of one to six adventurers at any level from 1 to 10, choose a dungeon challenge rating and a seed,
+       and delve. <code>HOW TO PLAY.txt</code> in the folder has the controls.</p>
+  </section>
+
+  <section>
+    <h2>3. Tell us what you think</h2>
+    <p>Anything helps: bugs, confusing screens, fights that felt unfair, things you liked. Paste screenshots straight into
+       the form. You need a free GitHub account to send feedback.</p>
+    <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues/new?template=feedback.yml">Give feedback</a>
+    <a class="btn alt" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues?q=label%3Afeedback">See what others said</a>
+  </section>
+</main>
+</body>
+</html>

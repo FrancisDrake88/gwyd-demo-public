@@ -1,0 +1,45 @@
+name: Feedback
+description: Tell us what happened, what you liked and what broke. Screenshots welcome.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for playing! Write as much or as little as you like. If you opened this from the game, the build and
+        dungeon details below are already filled in.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / what did you think?
+      description: Bugs, confusing bits, things you enjoyed, ideas.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop, or paste (Ctrl+V), images straight into this box. Win+Shift+S takes a screenshot.
+    validations:
+      required: false
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      placeholder: v0.1-demo
+  - type: input
+    id: level
+    attributes:
+      label: Party level
+  - type: input
+    id: party
+    attributes:
+      label: Party size
+  - type: input
+    id: cr
+    attributes:
+      label: Dungeon CR
+  - type: input
+    id: seed
+    attributes:
+      label: Seed

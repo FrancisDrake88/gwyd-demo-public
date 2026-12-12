@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Go West, Young Dwarves: tech demo</title>
+<title>Go West, Young Dwarves: Act 0 playtest</title>
 <style>
   :root { --bg:#1d1a16; --card:#2a2520; --ink:#efe6d8; --muted:#b9ab96; --gold:#d9a441; --gold2:#f0c060; }
   * { box-sizing:border-box; }
@@ -14,7 +14,7 @@
   .sub { color:var(--muted); margin:0 0 36px; font-style:italic; }
   section { background:var(--card); border:1px solid #3d352c; border-radius:10px; padding:24px 26px; margin-bottom:22px; }
   h2 { font-size:1.25rem; margin:0 0 12px; color:var(--gold); }
-  ol { margin:0; padding-left:22px; } li { margin:4px 0; }
+  ol, ul { margin:0; padding-left:22px; } li { margin:4px 0; }
   .btn { display:inline-block; margin-top:14px; padding:12px 22px; border-radius:8px; background:var(--gold);
          color:#1d1a16; font:600 1rem system-ui, sans-serif; text-decoration:none; }
   .btn:hover { background:var(--gold2); }
@@ -26,7 +26,7 @@
 <body>
 <main>
   <h1>Go West, Young Dwarves</h1>
-  <p class="sub">Tech demo: the dungeon delver. Build a party, pick a dungeon, see who walks out.</p>
+  <p class="sub">Act 0 playtest, v0.4: play the whole opening of the story, then go delving.</p>
 
   <section>
     <h2>1. Download</h2>
@@ -42,13 +42,28 @@
 
   <section>
     <h2>2. Play</h2>
-    <p>Build a party of one to six adventurers at any level from 1 to 10, choose a dungeon challenge rating and a seed,
-       and delve. <code>HOW TO PLAY.txt</code> in the folder has the controls.</p>
+    <p><b>Start here: New game, then Act 0 playtest.</b> It is the story's opening from the first scene to the last, with a
+       ready-made company: scenes, choices, sneaking, talking and fights. You can save between fights.</p>
+    <p><b>More to try: New game, then Dungeon delve.</b> Build a party of one to six adventurers at any level from 1 to 10, or
+       take a ready-made one, choose a challenge rating and a seed, and delve.</p>
+    <p><code>HOW TO PLAY.txt</code> in the folder has the controls.</p>
+  </section>
+
+  <section>
+    <h2>Known in v0.4</h2>
+    <ul>
+      <li><b>Stuck after the last fight, on the ship?</b> Click a square next to your leader, then click the green square. The
+          story goes on from there.</li>
+      <li>Act 0 has no pictures yet: the scenes are words on a plain page.</li>
+      <li>Act 0's fights are on the easy side. They will get harder.</li>
+      <li>To walk over a fallen foe, go round it for now: a click on it attacks.</li>
+    </ul>
   </section>
 
   <section>
     <h2>3. Tell us what you think</h2>
-    <p>Anything helps: bugs, confusing screens, fights that felt unfair, things you liked. Paste screenshots straight into
+    <p>Tell us how far you got in Act 0, and where it was confusing, dull or too easy. Anything else helps too: bugs,
+       confusing screens, fights that felt unfair, things you liked. Paste screenshots straight into
        the form. You need a free GitHub account to send feedback.</p>
     <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues/new?template=feedback.yml">Give feedback</a>
     <a class="btn alt" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues?q=label%3Afeedback">See what others said</a>

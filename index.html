@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Go West, Young Dwarves: Act 0 playtest</title>
+<title>Go West, Young Dwarves: a playtest</title>
+<meta name="description" content="A turn-based fantasy role-playing game about dwarves, the land their greed broke, and the tide that calls them back.">
 <style>
   :root { --bg:#1d1a16; --card:#2a2520; --ink:#efe6d8; --muted:#b9ab96; --gold:#d9a441; --gold2:#f0c060; }
   * { box-sizing:border-box; }
@@ -20,52 +21,101 @@
   .btn:hover { background:var(--gold2); }
   .btn.alt { background:transparent; color:var(--gold2); border:1px solid var(--gold); }
   .note { color:var(--muted); font-size:.92rem; margin-top:12px; }
+  p { margin:0 0 12px; } p:last-child { margin-bottom:0; }
+  .lead { font-size:1.12rem; }
+  li { margin:7px 0; }
   code { background:#1d1a16; padding:1px 6px; border-radius:4px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Go West, Young Dwarves</h1>
-  <p class="sub">Playtest v0.6: Act 0, and the start of Act 1 with a camp, a shop and levelling up.</p>
+  <p class="sub">A turn-based fantasy role-playing game. <span id="ver">Free playtest for Windows.</span></p>
 
   <section>
-    <h2>1. Download</h2>
-    <ol>
-      <li>Download <code>GWYD-demo.zip</code> (Windows 64-bit, about 90 MB).</li>
-      <li>Right-click it, choose <b>Extract All</b>, and type the password you were sent.</li>
-      <li>Open the extracted folder and run <b>GWYD.exe</b>. If Windows SmartScreen warns you, click
-          <b>More info</b>, then <b>Run anyway</b>.</li>
-    </ol>
-    <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/releases/latest">Download the demo</a>
-    <p class="note">No password? Ask whoever sent you this link.</p>
+    <h2>The story</h2>
+    <p class="lead">Eleven gods woke eleven clans of dwarves from the stone, and the clans dug eleven holds that stood like
+       the points of a star. They made fine things. Then one of them shut a door, so that none should see what he had made.</p>
+    <p>Greed went from hold to hold, until the dwarves shut out even their gods. Now something vast is being built in gold
+       under the old mine. One clan still listens, and its god has told them to repent, or be gone before the star falls.
+       <b>Act 0</b> is the story of the few who went down to look, and of the last ship out.</p>
+    <p><b>Act 1</b> begins more than two thousand years later. The faithful have made a home on a green island far to the
+       east, and kept eleven lamps lit for gods who do not answer. One morning the tide leaves a plate of gold on the sand,
+       stamped with a star of eleven points. It is still warm. Your ancestor built the last ship. Who are you?</p>
   </section>
 
   <section>
-    <h2>2. Play</h2>
-    <p><b>Start here: New game, then Act 0 playtest.</b> It is the story's opening from the first scene to the last, with a
-       ready-made company: scenes, choices, sneaking, talking and fights. You can save between fights.</p>
-    <p><b>Then: New game, then Act 1: make a character.</b> Make a character (omen scene, point budget, ancestor), play on to the camp, visit the shop, and go on a delve.</p>
-    <p><b>More to try: New game, then Dungeon delve.</b> Build a party of one to six adventurers at any level from 1 to 10, or
-       take a ready-made one, choose a challenge rating and a seed, and delve.</p>
-    <p><code>HOW TO PLAY.txt</code> in the folder has the controls.</p>
-  </section>
-
-  <section>
-    <h2>Known in v0.6</h2>
+    <h2>What it is about</h2>
     <ul>
-      <li>The camp, shop and level-up screens have had little mouse testing: expect rough edges.</li>
-      <li>There are no pictures yet: scenes are words on a plain page.</li>
+      <li><b>Greed, and what it costs.</b> A great people who wanted more than the gods had given them.</li>
+      <li><b>Exile and memory.</b> Who was saved, whose name was written down, and what is told about it afterwards.</li>
+      <li><b>Keeping faith.</b> Staying true when your own hold calls it treason, and when nobody answers.</li>
+      <li><b>Company.</b> You start Act 1 alone. Everyone who joins you has a trouble of their own.</li>
+      <li><b>Going home.</b> The old land is broken, and something in the west is calling.</li>
     </ul>
   </section>
 
   <section>
-    <h2>3. Tell us what you think</h2>
-    <p>Tell us how far you got in Act 0, and where it was confusing, dull or too easy. Anything else helps too: bugs,
-       confusing screens, fights that felt unfair, things you liked. Paste screenshots straight into
-       the form. You need a free GitHub account to send feedback.</p>
+    <h2>What is in the game now</h2>
+    <ul>
+      <li><b>The whole of Act 0:</b> the opening from first scene to last, with choices, sneaking, talking and fights.
+          West Home remembers who you saved.</li>
+      <li><b>An island to explore in Act 1:</b> travel a hex map day by day, make camp, meet what lives there, and enter
+          towns, ruins, mines and caverns.</li>
+      <li><b>114 written quests,</b> many with a dungeon of their own. Most can be settled in more than one way: talk,
+          sneak, pay or fight.</li>
+      <li><b>70 companions to win over,</b> each with a quest of their own. Lead a company of up to six.</li>
+      <li><b>Turn-based fights by tabletop rules:</b> position, cover, flanking, tripping and hiding all count, with
+          spells, summoned creatures, poison, and gazes that turn you to stone.</li>
+      <li><b>Your own hero:</b> eleven classes, nine peoples and levels 1 to 10, with feats, skills, spells, gods and
+          more than one class if you like.</li>
+      <li><b>Life between fights:</b> a camp, shops, an inn, hired help, treasure, rest, and burying the dead.</li>
+      <li><b>Dungeon delve:</b> endless random dungeons for your own party or a ready-made one, at the difficulty you
+          choose. The game can also play your party for you.</li>
+      <li><b>Comic-book portraits, music and sound.</b></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Download and play</h2>
+    <ol>
+      <li>Download <code>GWYD-demo.zip</code> (Windows 64-bit, about 190 MB). This button always gives you the newest version.</li>
+      <li>Right-click it, choose <b>Extract All</b>, and type the password you were sent.</li>
+      <li>Open the extracted folder and run <b>GWYD.exe</b>. If Windows SmartScreen warns you, click
+          <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>Choose <b>New game</b>, then <b>Act 0 playtest</b> for the story from the start, <b>Act 1: make a character</b>
+          for the island, or <b>Dungeon delve</b> for a quick fight.</li>
+    </ol>
+    <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/releases/latest">Download the demo</a>
+    <p class="note">No password? Ask whoever sent you this link. <code>HOW TO PLAY.txt</code> in the folder has the controls.
+       What changed in each version is on the download page.</p>
+  </section>
+
+  <section>
+    <h2>Still being made</h2>
+    <ul>
+      <li>The story goes as far as Act 1, and Act 1 has no ending yet. The voyage west is still to come.</li>
+      <li>Figures on the battle map are plain shapes for now, and some monsters and heroes have no portrait yet.</li>
+      <li>Level 10 is very hard.</li>
+      <li>Many screens have had little testing by real people. That is where you come in.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Tell us what you think</h2>
+    <p>How far did you get, and where was it confusing, dull or unfair? Bugs, stuck quests and things you liked all help.
+       Paste screenshots straight into the form. You need a free GitHub account, and what you write there is public.</p>
     <a class="btn" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues/new?template=feedback.yml">Give feedback</a>
     <a class="btn alt" href="https://github.com/FrancisDrake88/gwyd-demo-public/issues?q=label%3Afeedback">See what others said</a>
   </section>
+  <p class="note">A free, non-commercial playtest. Dungeon maps after donjon (dungeon.pl by drow), CC BY-NC 3.0.</p>
 </main>
+<script>
+// the newest release's name, so this page never shows an old version; without it the line above stays as it is
+fetch('https://api.github.com/repos/FrancisDrake88/gwyd-demo-public/releases/latest').then(r => r.ok ? r.json() : Promise.reject())
+  .then(r => { const v = (r.tag_name || '').replace('-demo', ''), d = new Date(r.published_at);
+    if (v) document.getElementById('ver').textContent = 'Free playtest for Windows: ' + v + ', ' +
+      d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; }).catch(() => {});
+</script>
 </body>
 </html>

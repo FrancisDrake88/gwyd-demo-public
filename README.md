@@ -1,6 +1,8 @@
-# Go West, Young Dwarves: Act 0 playtest
+# Go West, Young Dwarves: playtest
 
-Download page: https://francisdrake88.github.io/gwyd-demo-public/
+A turn-based fantasy role-playing game about dwarves, the land their greed broke, and the tide that calls them back.
+
+Story, features and download: https://francisdrake88.github.io/gwyd-demo-public/
 
 1. Download `GWYD-demo.zip` from the [latest release](https://github.com/FrancisDrake88/gwyd-demo-public/releases/latest).
 2. Right-click it, **Extract All**, and type the password you were sent.
